@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <rect width="200" height="200" rx="100" fill="#f3eee4"/>
+  <circle cx="100" cy="100" r="82" fill="none" stroke="#8c6d55" stroke-width="1.5"/>
+  <circle cx="100" cy="100" r="74" fill="none" stroke="#c9b8a5" stroke-width="0.8" stroke-dasharray="2 4"/>
+  <text x="100" y="120" text-anchor="middle" font-family="Songti SC, STSong, SimSun, Noto Serif SC, serif" font-size="72" fill="#8c6d55">罗</text>
+</svg>
