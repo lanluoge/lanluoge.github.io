@@ -190,8 +190,9 @@ a {
 }
 .hm-cell.lv1 { background: #e6d9c7; }
 .hm-cell.lv2 { background: #d8c3a8; }
-.hm-cell.lv3 { background: #b99674; }
+.hm-cell.lv3 { background: #b58d68; }
 .hm-cell.lv4 { background: #8c6d55; }
+.hm-cell.lv3, .hm-cell.lv4 { box-shadow: inset 0 0 0 1px rgba(108, 78, 52, .18); }
 .hm-cell.is-future { opacity: .35; }
 .hm-legend {
   display: flex; align-items: center; gap: 4px; margin-top: 12px;
