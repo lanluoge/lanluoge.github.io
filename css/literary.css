@@ -14,13 +14,13 @@ html, body {
   color: var(--ink);
 }
 
-/* 顶部横幅：纸色留白，收掉蓝色渐变与蒙版 */
-#page-header.full_page {
+/* 顶部横幅：纸色留白，收掉蓝色渐变与蒙版（首页与内页统一） */
+#page-header {
   background: linear-gradient(155deg, #f8f5ee 0%, #f1ebe0 55%, #e9e1d4 100%) !important;
   background-attachment: scroll !important;
-  min-height: 300px;
 }
-#page-header.full_page::before { display: none !important; }
+#page-header::before { display: none !important; }
+#page-header.full_page { min-height: 300px; }
 #page-header #site-title {
   color: var(--ink) !important;
   text-shadow: none !important;
@@ -38,6 +38,16 @@ html, body {
 #page-header #scroll-down .scroll-down-effects {
   color: var(--ink-soft) !important;
   text-shadow: none !important;
+}
+#page-header #post-info .post-title,
+#page-header .page-title,
+#page-header h1 {
+  color: var(--ink) !important;
+  text-shadow: none !important;
+}
+#page-header #post-meta,
+#page-header #post-meta a {
+  color: var(--ink-soft) !important;
 }
 
 /* 导航栏融入纸色 */
@@ -132,7 +142,7 @@ a {
   --line: #38332d;
   --accent: #c7a685;
 }
-[data-theme="dark"] #page-header.full_page {
+[data-theme="dark"] #page-header {
   background: linear-gradient(155deg, #26231f 0%, #201e1a 100%) !important;
 }
 [data-theme="dark"] #nav {
